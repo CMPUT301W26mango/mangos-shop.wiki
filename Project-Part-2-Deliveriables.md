@@ -1,11 +1,14 @@
 Team members:
-Arnav Chandra - 3arnav
+### Arnav Chandra - 3arnav
 
-Shashank Dahal - ShankRD
+### Shashank Dahal - ShankRD
 
-Aditya Gyawali - csaditya16
+### Aditya Gyawali - csaditya16
 
-Sammipya Pokharel - SamiPokh
+### Sammipya Pokharel - SamiPokh
 
-Sayuj Tiwari - sayujTiw
+### Sayuj Tiwari - sayujTiw
+
+# Project Part 2 Deliverables
+
 
