@@ -1,5 +1,5 @@
 Team members:
-Arnav Chandra - 3arnav\n
+Arnav Chandra - 3arnav
 
 Shashank Dahal - ShankRD
 
