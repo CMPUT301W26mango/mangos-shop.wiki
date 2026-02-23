@@ -10,7 +10,7 @@ Sammipya Pokharel - SamiPokh
 Sayuj Tiwari - sayujTiw
 
 ## Project Part 2 Deliverables
-[Product Backlog](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Product-Backlog)
+[Product Backlog](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Product-Backlog) \n
 [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 [CRC Cards](https://github.com/CMPUT301W26mango/mangos-shop/wiki/CRC-Cards)
 [Work Distribution](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Work-Distribution)
