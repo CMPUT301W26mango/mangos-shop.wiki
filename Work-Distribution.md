@@ -11,3 +11,7 @@
 - Contributed to Storyboard sequence
 - Contributed to label transitions
 - Contributed major screens and labelling
+
+### Sami
+- Contributed to Product Backlog (Entrants, Organizer)
+- COntributed to Story Descriptions
