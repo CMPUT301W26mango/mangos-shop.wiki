@@ -113,3 +113,41 @@
 | Provide location data for map display | |
 
 
+
+
+### LotteryManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Randomly select specified number of entrants from waiting list | Event |
+| Re-draw participant if they decline invitation | Event |
+| Keep track of lottery results | User |
+| Trigger notifications for selected/unselected entrants | NotificationManager |
+
+### NotificationManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Send targeted notifications to entrants | User |
+| Enforce user notification preferences | User |
+| Store log of all notifications | Admin |
+| Display log of notifications upon admin request | Organizer |
+
+### ImageManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store event posters | Event |
+| Replace/update existing posters | Organizer |
+| Delete posters upon admin request | Admin |
+| Enforce required image size and format | Event |
+
+### LocationManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store entrant geolocation when allowed | Event |
+| Display geographic location after signup | Organizer |
+| Request device location permission | User |
+| Provide location data for map display | Event |
+
