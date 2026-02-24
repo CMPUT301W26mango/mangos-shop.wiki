@@ -1,4 +1,4 @@
-## Ingredient
+
 
 ### IngredientActivity
 
