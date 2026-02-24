@@ -10,4 +10,4 @@
 ### Aditya
 - Contributed to Storyboard sequence
 - Contributed to label transitions
-- Contributed major screens and labelled them
+- Contributed major screens and labelling
