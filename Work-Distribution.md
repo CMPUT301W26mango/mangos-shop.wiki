@@ -15,3 +15,9 @@
 ### Sami
 - Contributed to Product Backlog (Entrants, Organizer)
 - Contributed to Story Descriptions
+
+### Shashank
+- Contributed to Storyboard sequence
+- Contributed to UI mockups
+- Contributed to Product Backlog (Admins)
+- Contributed to Story Descriptions
