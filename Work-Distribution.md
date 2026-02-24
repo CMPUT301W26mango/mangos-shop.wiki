@@ -3,11 +3,13 @@
 ## Part 2
 
 ### Sayuj
+- Contributed to UI Mockups
 - Contributed to Storyboard sequence
 - Contributed to label transitions
 - Contributed major screens and labelled them
 
 ### Aditya
+- Contributed to UI Mockups
 - Contributed to Storyboard sequence
 - Contributed to label transitions
 - Contributed major screens and labelling
