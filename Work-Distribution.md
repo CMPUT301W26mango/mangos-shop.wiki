@@ -23,3 +23,11 @@
 - Contributed to UI mockups
 - Contributed to Product Backlog (Admins)
 - Contributed to Story Descriptions
+
+### Ali
+- Worked on Object-Oriented Analysis
+- Documented initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators
+
+### Arnav
+- Worked on Object-Oriented Analysis
+- Documented initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators
