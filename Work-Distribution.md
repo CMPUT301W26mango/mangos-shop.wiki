@@ -1,2 +1,8 @@
-<h2>Part 2 Work Load</h2>
+# Work Distribution
 
+## Part 2
+
+### Sayuj
+- Contributed to Storyboard sequence
+- Contributed to label transitions
+- Contributed major screens and labelled them
