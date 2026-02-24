@@ -14,4 +14,4 @@
 
 ### Sami
 - Contributed to Product Backlog (Entrants, Organizer)
-- COntributed to Story Descriptions
+- Contributed to Story Descriptions
