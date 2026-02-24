@@ -9,6 +9,8 @@ Sammipya Pokharel - SamiPokh
 
 Sayuj Tiwari - sayujTiw
 
+Ali Zaidi - syalz77
+
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
 
