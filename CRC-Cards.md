@@ -1,4 +1,4 @@
-### User
+### Entrant
 
 | Responsibilities | Collaborators |
 |---|---|
