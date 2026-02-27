@@ -4,7 +4,7 @@
 |---|---|
 | Store entrant information | EventList |
 | Store device ID for easy login | Event |
-| Allow user to create/edit/delete profile | LotteryManager |
+| Allow entrant to create/edit/delete profile | LotteryManager |
 | Manage notification settings | LocationManager |
 | Request to join/leave waiting list | NotificationManager |
 | Request to see list of events | |
@@ -37,8 +37,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Delete events | User |
-| Delete user and organizer profiles | Organizer |
+| Delete events | Entrant |
+| Delete entrant and organizer profiles | Organizer |
 | Remove images | Event |
 | Browse events and profiles | EventList |
 | See all notification logs | NotificationManager |
@@ -50,7 +50,7 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Store event details & poster | User |
+| Store event details & poster | Entrant |
 | Store geolocation details if enabled | EventList |
 | Display event details & poster | Organizer |
 | Maintain waiting list | LotteryManager |
@@ -64,8 +64,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Show users list of events from Firebase | Event |
-| Give user option to filter list based off of preferences | User |
+| Show entrants list of events from Firebase | Event |
+| Give entrant option to filter list based off of preferences | Entrant |
 | | Admin |
 
 ---
@@ -75,7 +75,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Randomly select specified number of entrants from waiting list | Event |
-| Re-draw participant if they decline invitation | User |
+| Re-draw participant if they decline invitation | Entrant |
 | Keep track of lottery results | NotificationManager |
 | Trigger notifications for selected/unselected entrants | |
 
@@ -85,8 +85,8 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Send targeted notifications to entrants | User |
-| Enforce user notification preferences | Admin |
+| Send targeted notifications to entrants | Entrant |
+| Enforce entrant notification preferences | Admin |
 | Store log of all notifications | Organizer |
 | Display log of notifications upon admin request | Event |
 
@@ -109,7 +109,7 @@
 |---|---|
 | Store entrant geolocation when allowed | Organizer |
 | Display geographic location after they have signed up for an event | Event |
-| Request to track user device location | User |
+| Request to track entrant device location | Entrant |
 | Provide location data for map display | |
 
 
