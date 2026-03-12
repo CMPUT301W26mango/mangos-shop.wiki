@@ -10,4 +10,15 @@
 - CRC Cards should include a few database classes which are used by the other classes to pull data from Firebase
 - Users should have the ability to be an entrant or organizer
 
+### Thursday March 5
+- Lab meeting with TA
+- Talked about how we distributed the user stories
+- Clarified details about the project
+
+### Wednesday March 11
+- Went over everyone's progress so far
+- Discussed how to tweak certain implementations
+- Planned the app's user flow
+
+
 
