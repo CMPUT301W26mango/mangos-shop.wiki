@@ -14,8 +14,12 @@
 ### Sprint 4 (March 2 - March 8) 
 - Work on feeback received for Part 2, update product backlog, CRC cards and UI mockups and storyboard sequences 
 - Finish individual user stories with documentation and push to our own branches
-    - Test
-    - ex
+    - Shank: US 01.02.01, US 01.02.02, US 01.02.04, US 01.05.04, US 01.07.01 
+    - Aditya: US 01.01.01, US 01.01.02, US 01.01.03, US 02.03.01
+    - Ai: US 01.05.05, US 01.06.01, US 01.06.02, US 02.04.01 
+    - Sayuj: US 02.01.01, US 02.01.04, US 02.04.02
+    - Sami: US 02.02.01, US 02.02.03, US 02.06.05
+    - Arnav: US 03.03.01, US 03.04.01, US 03.05.01
 
 ### Sprint 5 (March 9 - March 15) 
 - Merge all our branches & resolve conflicts
