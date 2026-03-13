@@ -154,8 +154,7 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Display input fields for organizers to create events (name, type, date, registration dates, poster upload, etc.)
-| EventFirebaseManager|
+| Display input fields for organizers to create events (name, type, date, registration dates, poster upload, etc.)| EventFirebaseManager|
 | Add event to Firebase database after "Create Event" is clicked| Organizer |
 
 
