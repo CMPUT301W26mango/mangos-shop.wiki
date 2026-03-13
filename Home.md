@@ -12,7 +12,6 @@ Sayuj Tiwari - sayujTiw
 Ali Zaidi - syalz77
 
 ## Project Part 2 Deliverables
-* [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
 
 * [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
@@ -28,3 +27,5 @@ Ali Zaidi - syalz77
 * [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 * [UML Diagram](https://github.com/CMPUT301W26mango/mangos-shop/wiki/UML-Diagram)
+
+* [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
