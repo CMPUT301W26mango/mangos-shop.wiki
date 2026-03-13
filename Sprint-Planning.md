@@ -12,8 +12,9 @@
 - Distribute half-way user stories
 
 ### Sprint 4 (March 2 - March 8) 
-- Work on feeback received for Part 2
+- Work on feeback received for Part 2, update product backlog, CRC cards and UI mockups and storyboard sequences
 - Finish individual user stories with documentation and push to our own branches
+* a
 
 ### Sprint 5 (March 9 - March 15) 
 - Merge all our branches & resolve conflicts
