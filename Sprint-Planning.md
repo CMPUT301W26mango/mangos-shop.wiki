@@ -1,9 +1,6 @@
 ### Sprint 1 (February 9 - February 15) 
 - Understand project scope and go over user stories
 - Distribute Work 
-  - TEst
-
-
 
 ### Sprint 2 (February 16 - February 22) 
 - Complete product backlog and story descriptions
@@ -17,8 +14,6 @@
 ### Sprint 4 (March 2 - March 8) 
 - Work on feeback received for Part 2, update product backlog, CRC cards and UI mockups and storyboard sequences 
 - Finish individual user stories with documentation and push to our own branches:
-
-
 
 ### Sprint 5 (March 9 - March 15) 
 - Merge all our branches & resolve conflicts
