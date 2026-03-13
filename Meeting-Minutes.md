@@ -20,5 +20,15 @@
 - Discussed how to tweak certain implementations
 - Planned the app's user flow
 
+### Thursday March 12
+- Lab meeting with TA
+- Talked about who did which user stories
+- Clarified some doubts 
+- Demoed what we had 
 
-
+### Friday March 13
+- Finalized individual parts based on feedback from one another
+- Ran all the tests
+- Finalized UML
+- Checked the updated CRC, backlog and storyboard/mockups
+- Got everything ready for submission
