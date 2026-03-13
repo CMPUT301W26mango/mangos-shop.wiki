@@ -21,6 +21,6 @@ Ali Zaidi - syalz77
 * [Work Distribution](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Work-Distribution)
 
 ## Project Part 3 Deliverables
-* [Meeting Notes](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Meeting-Minutes)
+* [Meeting Minutes](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Meeting-Minutes)
 
 
