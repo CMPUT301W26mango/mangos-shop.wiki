@@ -26,3 +26,7 @@ Ali Zaidi - syalz77
 * [Sprint Planning](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Sprint-Planning)
 
 * [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+
+* [UML Diagram](https://github.com/CMPUT301W26mango/mangos-shop/wiki/UML-Diagram)
+
+* [Work Distribution](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Work-Distribution)
