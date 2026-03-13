@@ -128,15 +128,15 @@
 |---|---|
 | Store event with unique EventID| Event |
 | Store event information (name, capacity, date, description, type, geolocation requirement, location, waiting list size, organizer name, image URL, QR code, registration dates)| Admin|
-| Request to track entrant device location | Entrant |
-| Provide location data for map display | |
+| Request to track entrant device location | |
+| Provide all event information when requested by app | |
 
 
-### LocationManager
+### SignupUI
 
 | Responsibilities | Collaborators |
 |---|---|
-| Store entrant geolocation when allowed | Organizer |
-| Display geographic location after they have signed up for an event | Event |
-| Request to track entrant device location | Entrant |
-| Provide location data for map display | |
+| Display input fields for user sign-up(name, email, phone number | UserFirebaseManager|
+| Allow user to sign-up as entrant, organizer,or admin | Entrant|
+| Create new profile on Firebase after sign-up is confirmed| Admin|
+||Organizer |
