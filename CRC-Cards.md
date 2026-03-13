@@ -68,6 +68,8 @@
 | Show entrants list of events from Firebase with poster image | Entrant|
 | Give entrant option to filter list based off of preferences | Admin|
 | Display event details when event is clicked |
+| Display button to show lottery criteria/guidelines |
+| Display button to scan event QR codes |
 
 ---
 
