@@ -22,6 +22,7 @@ Ali Zaidi - syalz77
 
 ## Project Part 3 Deliverables
 * [Meeting Minutes](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Meeting-Minutes)
+
 * [Sprint Planning](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Sprint-Planning)
 
-
+* [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
