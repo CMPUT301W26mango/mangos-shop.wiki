@@ -2,7 +2,7 @@
 
 | Responsibilities | Collaborators |
 |---|---|
-| Store entrant information | EventList |
+| Store entrant information | EventListUI |
 | Store device ID for easy login | Event |
 | Allow entrant to create/edit/delete profile | LotteryManager |
 | Manage notification settings | LocationManager |
@@ -21,7 +21,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Create/edit events | Event |
-| Set registration period for event | EventList |
+| Set registration period for event | EventListUI |
 | Enable/disable geolocation requirement for events | NotificationManager |
 | Request to see map of entrants in waiting list | LotteryManager |
 | Upload/update event poster with event details | ImageManager |
@@ -40,7 +40,7 @@
 | Delete events | Entrant |
 | Delete entrant and organizer profiles | Organizer |
 | Remove images | Event |
-| Browse events and profiles | EventList |
+| Browse events and profiles | EventListUI |
 | See all notification logs | NotificationManager |
 | | ImageManager |
 
@@ -51,22 +51,23 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Store event details & poster | Entrant |
-| Store geolocation details if enabled | EventList |
+| Store geolocation details if enabled | EventListUI |
 | Display event details & poster | Organizer |
 | Maintain waiting list | LotteryManager |
 | Keep track of entrant status (Waiting, Chosen, Accepted, Rejected) by pulling data from Firebase | ImageManager |
 | Enforce event registration deadline and capacity | LocationManager |
-| Display criteria or guidelines for the lottery selection process | |
+| Display criteria or guidelines for the lottery selection process | EventFirebaseManager |
 
 ---
 
-### EventList
+### EventListUI
 
 | Responsibilities | Collaborators |
 |---|---|
-| Show entrants list of events from Firebase | Event |
-| Give entrant option to filter list based off of preferences | Entrant |
-| | Admin |
+| Fetch list of events from Firebase | EventFirebaseManager |
+| Show entrants list of events from Firebase with poster image | Entrant|
+| Give entrant option to filter list based off of preferences | Admin|
+| Display event details when event is clicked |
 
 ---
 
