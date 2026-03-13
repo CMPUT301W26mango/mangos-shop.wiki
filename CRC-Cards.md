@@ -140,3 +140,39 @@
 | Allow user to sign-up as entrant, organizer,or admin | Entrant|
 | Create new profile on Firebase after sign-up is confirmed| Admin|
 ||Organizer |
+
+### EventDetailsUI
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display event details (poster, title, type, date, registration dates, organizer name) | EventFirebaseManager|
+| Show lottery info and guidelines/criteria| Entrant|
+| Provide register button for user registration| Admin|
+|| Organizer|
+
+### EventCreationUI
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display input fields for organizers to create events (name, type, date, registration dates, poster upload, etc.)
+| EventFirebaseManager|
+| Add event to Firebase database after "Create Event" is clicked| Organizer |
+
+
+### BrowseProfileUI
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display list of profiles for admin to view| UserFirebaseManager|
+| Allow admin to delete profiles| Admin |
+| | Entrant|
+
+
+### EditProfileUI
+
+| Responsibilities | Collaborators |
+|---|---|
+| Allow users edits/delete their profiles| UserFirebaseManager|
+| | Admin |
+| | Organizer |
+| | Entrant|
