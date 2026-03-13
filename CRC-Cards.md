@@ -113,4 +113,30 @@
 | Request to track entrant device location | Entrant |
 | Provide location data for map display | |
 
+### UserFirebaseManager
 
+| Responsibilities | Collaborators |
+|---|---|
+| Store email name phone and role for each user | Organizer |
+| Keep track if user has requested to be admin|Entrant  |
+| Track if user is admin|Admin|
+| Provide user info when requested by app | |
+
+### EventFirebaseManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store event with unique EventID| Event |
+| Store event information (name, capacity, date, description, type, geolocation requirement, location, waiting list size, organizer name, image URL, QR code, registration dates)| Admin|
+| Request to track entrant device location | Entrant |
+| Provide location data for map display | |
+
+
+### LocationManager
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store entrant geolocation when allowed | Organizer |
+| Display geographic location after they have signed up for an event | Event |
+| Request to track entrant device location | Entrant |
+| Provide location data for map display | |
