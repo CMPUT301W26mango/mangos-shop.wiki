@@ -57,6 +57,6 @@
 
 ### Monday April 6
 - Tested evertything one final time
-- UPdated UML
-- Uploaded Storyboard
+- Updated the UML
+- Uploaded the Storyboard
 - Assigned and modified backglog
