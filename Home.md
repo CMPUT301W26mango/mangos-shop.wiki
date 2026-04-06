@@ -29,3 +29,14 @@ Ali Zaidi - syalz77
 * [UML Diagram](https://github.com/CMPUT301W26mango/mangos-shop/wiki/UML-Diagram)
 
 * [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
+
+## Project Part 3 Deliverables
+* [Meeting Minutes](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Meeting-Minutes)
+
+* [Sprint Planning](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Sprint-Planning)
+
+* [UI Mockup & Storboard Sequences](https://github.com/CMPUT301W26mango/mangos-shop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+
+* [UML Diagram](https://github.com/CMPUT301W26mango/mangos-shop/wiki/UML-Diagram)
+
+* [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
