@@ -40,7 +40,7 @@
 
 ### Monday March 23
 - Split the user stories
-- Reviewwed new user stories
+- Reviewed new user stories
 - Planned sprints 
 
 ### Thursday March 26
