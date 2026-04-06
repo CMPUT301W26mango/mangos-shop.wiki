@@ -28,7 +28,8 @@
 - Create UML diagrams
 
 ### Sprint 6 (March 16 - March 22) 
-- Go over Part 3 requirements
+- Go over Part 4 requirements
+- 
 
 ### Sprint 7 (March 23 - March 29) 
 - Go over Part 3 requirements
