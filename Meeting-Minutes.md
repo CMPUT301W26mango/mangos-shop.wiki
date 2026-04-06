@@ -32,3 +32,31 @@
 - Finalized UML
 - Checked the updated CRC, backlog and storyboard/mockups
 - Got everything ready for submission
+
+### Thursday March 19
+- Lab meeting with TA
+- Discussed brief feedback for part 3 
+- Talked about wow factor 
+
+### Monday March 23
+- Split the user stories
+- Reviewwed new user stories
+- Planned sprints 
+
+### Thursday March 26
+- Lab meeting with TA
+- Talked about who did which user stories
+- Talked about what we aim to finish next
+- Clarified some doubts 
+- Demoed what we had 
+
+### Thursday April 2
+- Lab meeting with TA
+- Talked about who did which user stories
+- Talked about what we aim to finish next
+
+### Monday April 6
+- Tested evertything one final time
+- UPdated UML
+- Uploaded Storyboard
+- Assigned and modified backglog
