@@ -29,13 +29,24 @@
 
 ### Sprint 6 (March 16 - March 22) 
 - Go over Part 4 requirements
-- 
+- Finalize WOW factor
 
 ### Sprint 7 (March 23 - March 29) 
-- Go over Part 3 requirements
+- Distribute user stories
+- Check new user stories
+- Finish individual user stories with documentation and push to our own branches
+    - Shank: US 01.02.01, US 01.02.02, US 01.02.04, US 01.05.04, US 01.07.01 
+    - Aditya: US 01.01.01, US 01.01.02, US 01.01.03, US 02.03.01
+    - Ali: US 01.05.05, US 01.06.01, US 01.06.02, US 02.04.01 
+    - Sayuj: US 02.01.01, US 02.01.04, US 02.04.02
+    - Sami: US 02.02.01, US 02.02.03, US 02.06.05
+    - Arnav: US 03.03.01, US 03.04.01, US 03.05.01
 
 ### Sprint 8 (March 30 - April 6) 
-- Go over Part 3 requirements
+- Test evertything one after mergin
+- Update the UML
+- Update the Storyboard
+- Update backlog
 
 
 
