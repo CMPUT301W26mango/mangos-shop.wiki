@@ -30,7 +30,7 @@ Ali Zaidi - syalz77
 
 * [Product Backlog](https://github.com/orgs/CMPUT301W26mango/projects/1)
 
-## Project Part 3 Deliverables
+## Project Part 4 Deliverables
 * [Meeting Minutes](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Meeting-Minutes)
 
 * [Sprint Planning](https://github.com/CMPUT301W26mango/mangos-shop/wiki/Sprint-Planning)
